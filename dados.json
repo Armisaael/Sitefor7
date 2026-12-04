@@ -1,7 +1,7 @@
 {
   "site": {
-    "usuario": "Natan Silva",
-    "repo": "SEU_REPOSITORIO",
+    "usuario": "Armisaael",
+    "repo": "Sitefor7",
     "branch": "main"
   },
   "pessoa": {
@@ -16,7 +16,7 @@
     "contatos": [
       { "nome": "Google Scholar", "url": "https://scholar.google.com/..." },
       { "nome": "ORCID", "url": "https://orcid.org/..." },
-      { "nome": "GitHub", "url": "https://github.com/SEU_USUARIO" },
+      { "nome": "GitHub", "url": "https://github.com/Rillck" },
       { "nome": "LinkedIn", "url": "https://linkedin.com/in/..." }
     ],
     "cv": {
@@ -26,30 +26,44 @@
   },
   "projetos": [
     {
-      "titulo": "Nome do projeto",
-      "resumo": "Uma ou duas frases sobre o que o projeto faz e o resultado principal.",
+      "titulo": "DeepMiner-TESS",
+      "resumo": "PREENCHER",
       "ano": "2026",
       "status": "Em andamento",
-      "tags": ["Tag 1", "Tag 2"],
-      "arxiv": "2601.00001",
-      "repo": "SEU_USUARIO/nome-do-repo",
+      "tags": ["Python", "TESS"],
+      "arxiv": "",
+      "repo": "Rillck/DeepMiner-TESS",
       "demo": "",
       "pdf": "",
       "doi": "",
       "destaque": true
+    },
+    {
+      "titulo": "Auto_TESS-Localize",
+      "resumo": "PREENCHER",
+      "ano": "2025",
+      "status": "Concluído",
+      "tags": ["Python", "TESS"],
+      "arxiv": "",
+      "repo": "Rillck/Auto_TESS-Localize",
+      "demo": "",
+      "pdf": "",
+      "doi": "",
+      "destaque": false
+    },
+    {
+      "titulo": "TIC-GrabFile",
+      "resumo": "PREENCHER",
+      "ano": "2025",
+      "status": "Concluído",
+      "tags": ["Python", "TESS"],
+      "arxiv": "",
+      "repo": "Rillck/TIC-GrabFile",
+      "demo": "",
+      "pdf": "",
+      "doi": "",
+      "destaque": false
     }
   ],
-  "artigos": [
-    {
-      "titulo": "Título do artigo",
-      "autores": "S. Nome, A. Coautor",
-      "veiculo": "Nome da revista ou evento",
-      "ano": "2026",
-      "tipo": "Artigo",
-      "resumo": "Resumo curto.",
-      "doi": "10.xxxx/xxxxx",
-      "pdf": "",
-      "bibtex": "@article{nome2026,\n  title={Título do artigo},\n  author={Nome, S. and Coautor, A.},\n  journal={Nome da revista},\n  year={2026}\n}"
-    }
-  ]
+  "artigos": []
 }
