@@ -1,0 +1,55 @@
+{
+  "site": {
+    "usuario": "SEU_USUARIO",
+    "repo": "SEU_REPOSITORIO",
+    "branch": "main"
+  },
+  "pessoa": {
+    "nome": "Seu Nome",
+    "cargo": "Doutorando em [Programa], [Universidade]",
+    "bio": "Pesquisa sobre [tema]. Trabalho com [métodos/ferramentas]. Antes do doutorado, [formação ou experiência relevante].",
+    "email": "seu.email@instituicao.edu.br",
+    "pesquisa": [
+      "Linha de pesquisa 1: uma frase descrevendo o foco.",
+      "Linha de pesquisa 2: uma frase descrevendo o foco."
+    ],
+    "contatos": [
+      { "nome": "Google Scholar", "url": "https://scholar.google.com/..." },
+      { "nome": "ORCID", "url": "https://orcid.org/..." },
+      { "nome": "GitHub", "url": "https://github.com/SEU_USUARIO" },
+      { "nome": "LinkedIn", "url": "https://linkedin.com/in/..." }
+    ],
+    "cv": {
+      "pdf": "cv/curriculo.pdf",
+      "fonte": "cv/curriculo.tex"
+    }
+  },
+  "projetos": [
+    {
+      "titulo": "Nome do projeto",
+      "resumo": "Uma ou duas frases sobre o que o projeto faz e o resultado principal.",
+      "ano": "2026",
+      "status": "Em andamento",
+      "tags": ["Tag 1", "Tag 2"],
+      "arxiv": "2601.00001",
+      "repo": "SEU_USUARIO/nome-do-repo",
+      "demo": "",
+      "pdf": "",
+      "doi": "",
+      "destaque": true
+    }
+  ],
+  "artigos": [
+    {
+      "titulo": "Título do artigo",
+      "autores": "S. Nome, A. Coautor",
+      "veiculo": "Nome da revista ou evento",
+      "ano": "2026",
+      "tipo": "Artigo",
+      "resumo": "Resumo curto.",
+      "doi": "10.xxxx/xxxxx",
+      "pdf": "",
+      "bibtex": "@article{nome2026,\n  title={Título do artigo},\n  author={Nome, S. and Coautor, A.},\n  journal={Nome da revista},\n  year={2026}\n}"
+    }
+  ]
+}

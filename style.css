@@ -1,0 +1,50 @@
+:root { --fg:#222; --muted:#6b6b6b; --line:#e5e5e5; --accent:#1f4fb4; --bg:#fff; --tag:#eef3ff; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--fg); background:var(--bg); line-height:1.6; }
+a { color: var(--accent); }
+main { max-width: 780px; margin: 0 auto; padding: 0 18px 72px; }
+
+nav.menu { display:flex; flex-wrap:wrap; gap:4px 16px; padding:14px 0; font-size:.92rem; }
+nav.menu a { text-decoration:none; color:var(--fg); }
+nav.menu a.atual, nav.menu a:hover { color:var(--accent); }
+
+h1 { font-size:1.9rem; margin:.3em 0 .1em; }
+h2 { font-size:1.15rem; margin:2.2em 0 .6em; border-bottom:1px solid var(--line); padding-bottom:.3em; }
+.cargo { color:var(--muted); margin:0 0 .8em; }
+.bio p { margin:.5em 0; }
+.contatos { display:flex; flex-wrap:wrap; gap:6px 14px; font-size:.92rem; margin-top:.8em; }
+
+.btns { display:flex; flex-wrap:wrap; gap:8px; margin:.6em 0 0; }
+.btn { display:inline-block; padding:6px 12px; border-radius:6px; font-size:.88rem; text-decoration:none;
+       border:1px solid var(--accent); color:var(--accent); background:#fff; cursor:pointer; font-family:inherit; }
+.btn:hover { background:var(--accent); color:#fff; }
+.btn.primario { background:var(--accent); color:#fff; }
+.btn.ativo { background:var(--accent); color:#fff; }
+
+.filtros { display:flex; flex-wrap:wrap; gap:6px; margin:.4em 0 1em; }
+.tag { display:inline-block; background:var(--tag); color:var(--accent); font-size:.78rem; padding:2px 8px; border-radius:999px; margin-right:4px; }
+
+.item { padding:16px 0; border-bottom:1px solid var(--line); }
+.item h3 { margin:0 0 .2em; font-size:1.02rem; font-weight:600; }
+.item .meta { color:var(--muted); font-size:.86rem; }
+.item p { margin:.4em 0 0; font-size:.95rem; }
+
+.bibtex { display:none; margin-top:.6em; background:#f6f6f6; padding:10px; border-radius:6px; font-size:.8rem; overflow-x:auto; white-space:pre; }
+.bibtex.aberto { display:block; }
+
+.rodape { margin-top:3em; color:var(--muted); font-size:.85rem; border-top:1px solid var(--line); padding-top:1em; }
+.vazio { color:var(--muted); font-style:italic; }
+
+/* Página mínima */
+.minimal h1 { margin-top:1.2em; }
+.minimal .lista-min { list-style:none; padding:0; margin:0; }
+.minimal .lista-min li { padding:8px 0; border-bottom:1px solid var(--line); display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+.minimal .lista-min a.titulo { text-decoration:none; color:var(--fg); }
+.minimal .lista-min a.titulo:hover { color:var(--accent); }
+.minimal .lista-min .ano { color:var(--muted); font-size:.86rem; }
+
+/* Página de projeto */
+.projeto-card { border:1px solid var(--line); border-radius:12px; padding:20px; margin:18px 0; }
+.projeto-card h2 { border:none; margin:0 0 .2em; font-size:1.2rem; }
+.projeto-card .status { color:var(--muted); font-size:.86rem; }
+.projeto-card p { margin:.6em 0; }

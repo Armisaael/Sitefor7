@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Acadêmico</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-pagina="academico">
+<main>
+  <nav class="menu">
+    <a href="index.html">Início</a>
+    <a href="projeto.html">Projetos</a>
+    <a href="academico.html" class="atual">Acadêmico</a>
+  </nav>
+
+  <h1 id="nome">Seu Nome</h1>
+  <div class="cargo" id="cargo"></div>
+  <nav class="menu">
+    <a href="#sec-sobre">Sobre</a>
+    <a href="#sec-pesquisa">Pesquisa</a>
+    <a href="#sec-projetos">Projetos</a>
+    <a href="#sec-publicacoes">Publicações</a>
+    <a href="#sec-cv">CV</a>
+    <a href="#sec-contato">Contato</a>
+  </nav>
+
+  <section id="sec-sobre">
+    <h2>Sobre</h2>
+    <p class="bio" id="bio"></p>
+    <div class="contatos" id="contatos"></div>
+  </section>
+
+  <section id="sec-pesquisa">
+    <h2>Pesquisa</h2>
+    <ul id="pesquisa"></ul>
+  </section>
+
+  <section id="sec-projetos">
+    <h2>Projetos</h2>
+    <div id="projetos"></div>
+  </section>
+
+  <section id="sec-publicacoes">
+    <h2>Publicações</h2>
+    <div class="filtros" id="filtros-artigos"></div>
+    <div id="artigos"></div>
+  </section>
+
+  <section id="sec-cv">
+    <h2>CV</h2>
+    <div class="btns">
+      <a class="btn primario" id="cv-pdf" href="#" target="_blank" rel="noopener">Baixar CV (PDF)</a>
+      <a class="btn" id="cv-edit" href="#" target="_blank" rel="noopener">Editar LaTeX no GitHub</a>
+    </div>
+  </section>
+
+  <section id="sec-contato">
+    <h2>Contato</h2>
+    <p id="email"></p>
+  </section>
+
+  <div class="rodape">
+    <div id="rodape"></div>
+    <a href="#" id="editar-dados" target="_blank" rel="noopener">Editar dados no GitHub</a>
+  </div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
