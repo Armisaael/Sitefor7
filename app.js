@@ -17,7 +17,7 @@
     return el("a", { class: classe, href, target: "_blank", rel: "noopener" }, rotulo);
   }
 
-  // Monta os botões de um projeto a partir dos campos preenchidos
+  // Isso aqui monta os botões de um projeto a partir dos campos preenchidos
   function botoesProjeto(p) {
     const b = [];
     if (p.arxiv) {
@@ -44,7 +44,7 @@
     if ($("rodape")) $("rodape").textContent = `© ${new Date().getFullYear()} ${P.nome}`;
   }
 
-  // Página minimalista: lista simples dos projetos
+  // Já nessa página á pagina "minimalista": Faz uma lista simples dos projetos
   function renderMinimal() {
     $("projetos").replaceChildren(...d.projetos.map(p => {
       const li = el("li");
