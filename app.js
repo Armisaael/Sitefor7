@@ -1,4 +1,4 @@
-// Lê dados.json e preenche a página conforme data-pagina no <body>
+//Lê dados.json e preenche a página conforme data-pagina no <body>
 (async function () {
   const d = await fetch("dados.json").then(r => r.json());
   const S = d.site, P = d.pessoa;
@@ -17,7 +17,7 @@
     return el("a", { class: classe, href, target: "_blank", rel: "noopener" }, rotulo);
   }
 
-  // Isso aqui monta os botões de um projeto a partir dos campos preenchidos
+  //Isso aqui monta os botões de um projeto a partir dos campos preenchidos
   function botoesProjeto(p) {
     const b = [];
     if (p.arxiv) {
@@ -44,7 +44,7 @@
     if ($("rodape")) $("rodape").textContent = `© ${new Date().getFullYear()} ${P.nome}`;
   }
 
-  // Já nessa página á pagina "minimalista": Faz uma lista simples dos projetos
+  //Já nessa página á pagina minimal: Faz uma lista simples dos projetos
   function renderMinimal() {
     $("projetos").replaceChildren(...d.projetos.map(p => {
       const li = el("li");
